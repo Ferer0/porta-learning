@@ -93,12 +93,12 @@ export async function localFetch(url,options={}){
 export function showTrainingCodes(form){
   if(mode!=='pilot')return
   const choice=form.querySelector('select')
-  for(const entry of roster){
+  for(const [index,entry] of roster.entries()){
     const role={admin:'Администратор',employee:'Сотрудник',expert:'Эксперт',manager:'Руководитель'}[entry.person.rights]
-    choice.add(new Option(entry.person.name+' · '+role,String(choice.length)))
+    choice.add(new Option(entry.person.name+' · '+role,String(index)))
   }
   choice.onchange=()=>{
-    form.querySelector('input').value=roster[Number(choice.value)]?.value||''
+    form.querySelector('input').value=choice.value===''?'':roster[Number(choice.value)]?.value||''
   }
   document.getElementById('portal-loading')?.remove()
 }
