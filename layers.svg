@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="184" viewBox="0 0 300 184" fill="none">
+ <defs>
+ <radialGradient id="a"><stop stop-color="#297ccc" stop-opacity=".47"/><stop offset="1" stop-color="#2265c1" stop-opacity="0"/></radialGradient>
+ <linearGradient id="b" x1="0" x2="1" y1="0" y2=".6"><stop stop-color="#80def2"/><stop offset=".46" stop-color="#3284e8"/><stop offset="1" stop-color="#244ca5"/></linearGradient>
+ <linearGradient id="c" x2="1" y2=".5"><stop stop-color="#eafffc"/><stop offset=".55" stop-color="#6ef4d4"/><stop offset="1" stop-color="#0794b6"/></linearGradient>
+ <linearGradient id="d" x2=".95" y2="1"><stop stop-color="#345780"/><stop offset="1" stop-color="#131a3d"/></linearGradient>
+ <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".7" fill="#86cafa" fill-opacity=".26"/></pattern>
+ <path id="tile" d="M75 92Q68 88 75 84L142 49Q150 45 158 49L225 84Q232 88 225 92L158 127Q150 131 142 127Z"/>
+ </defs>
+ <ellipse cx="149" cy="89" rx="150" ry="92" fill="url(#a)"/>
+ <rect width="300" height="182" fill="url(#grid)" />
+ <g stroke="#539acc" opacity=".58"><path d="M24 113h35l63 33m174-82h-41l-32 19M70 52 38 68H9m220 50 31 16h27"/><ellipse cx="150" cy="87" rx="133" ry="47" transform="rotate(-18 150 87)" stroke-dasharray="3 5"/></g>
+ <g fill="#65e6d6"><circle cx="24" cy="113" r="3"/><circle cx="265" cy="64" r="3"/><circle cx="52" cy="61" r="2"/><circle cx="273" cy="134" r="2"/></g>
+ <use href="#tile" y="40" fill="url(#d)" stroke="#446db9"/><use href="#tile" y="32" fill="#233e72" stroke="#679be7"/>
+ <use href="#tile" y="9" fill="#1e55a1" stroke="#3b7ebb"/><use href="#tile" fill="url(#b)" stroke="#7abefe"/>
+ <use href="#tile" y="-25" fill="#146c92" stroke="#3fb4ce"/><use href="#tile" y="-33" fill="url(#c)" stroke="#aaffed"/>
+ <path d="m116 53 33-17 34 17v11l-12 6V57l-22-11-21 11v13l-12-6Z" fill="#154361"/><path d="m139 63 10-5 11 5v12l-11 5-10-5Z" fill="#eaffff"/>
+ <path d="M150 97v64M73 56v64m154-64v64" stroke="#bdffff" stroke-dasharray="2 4" opacity=".8"/>
+ <g fill="#ecffff"><circle cx="150" cy="96" r="3"/><circle cx="73" cy="56" r="2"/><circle cx="227" cy="56" r="2"/><circle cx="71" cy="121" r="2"/></g>
+ </svg>

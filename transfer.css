@@ -1,0 +1,25 @@
+/* Дополнительная практика с отложенным повтором на карте навыков. */
+.tf-panel{padding-block:26px 8px}
+.tf-panel h2,.tf-drills-title{font-size:20px;line-height:1.35;letter-spacing:-.3px}
+.tf-drills-title{margin-top:22px}
+.tf-panel>p{max-width:730px;font-size:15px;line-height:1.55;color:#b9c9e2;margin:6px 0 15px}
+.tf-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:14px}
+.tf-tile{padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;border:1px solid #335378;border-radius:17px;background:linear-gradient(125deg,#142c50,#101e35)}
+.tf-tile>div{flex:1 1 190px}
+.tf-tile h3{margin:0 0 4px;font-size:17px;line-height:1.35}
+.tf-tile strong,.tf-tile small{display:block;font-size:13px;font-weight:450;line-height:1.55;color:#b4c8e7}
+.tf-tile strong{color:#aed0ff;font-size:14px}
+.tf-tile .tf-ok{color:var(--aqua)}
+.tf-tile .plain,#tf-hint{min-height:42px}
+#tf-form [hidden]{display:none}
+#tf-form{gap:12px}
+#tf-form label{color:#c6d9f6}
+#tf-form small{font-size:13px;color:#b2c7e4;line-height:1.5}
+#tf-form :is(input,textarea){font-size:16px}
+#tf-form .sk-response,#tf-form .sk-guide{scroll-margin:10px;line-height:1.55}
+.large-type :is(#tf-form small,.tf-tile strong,.tf-tile small){font-size:16px}
+@media(max-width:480px){
+  .tf-tile{padding:15px;gap:9px}
+  .tf-tile>div{flex-basis:100%}
+  .tf-tile button,#tf-form .row button{flex-grow:1;min-height:44px}
+}

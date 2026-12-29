@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font:16px/1.53 "Segoe UI",sans-serif;background:#090f1d;color:#eef4ff;scroll-padding-top:122px}
+body{margin:0}
+main{width:min(980px,94%);margin:28px auto;overflow-wrap:anywhere}
+header,section,article,form{background:#101d31;border:1px solid #293c55;padding:clamp(16px,3vw,32px);border-radius:18px;margin:12px 0}
+header{background:linear-gradient(115deg,#11284e,#103744)}
+a,summary{color:#92d8ff;text-decoration:none}
+a:hover,summary:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #75ece1;outline-offset:3px}
+h1,h2,h3{line-height:1.18}
+h1{font-size:clamp(1.95rem,4vw,3rem);margin:24px 0 0;letter-spacing:-.03em}
+h2{font-size:1.4rem;margin:0 0 14px}
+h3{margin:12px 0;font-size:1.3rem}
+h3 a{color:#f2f7ff}
+#rows h2{margin:38px 0 16px}
+li{margin:14px 0}
+p,li,dd{color:#cbd9ee}
+p{margin:10px 0}
+strong,b{color:#f3f7ff}
+.top,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+small,.next b,dt,label{color:#a7bfd9;font-size:.89rem;font-weight:600}
+.next b{margin-right:8px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.stats div{border-top:1px solid #476180;padding-top:8px;font-size:.95rem;color:#c4d6ef}
+.stats strong{display:block;color:#89edda;font-size:2rem}
+.s0{color:#8fe5cb}.s1{color:#ffcb83}.s2{color:#bac6e9}
+form:not([hidden]){display:grid;grid-template-columns:1fr 1fr 1.15fr auto;gap:6px 12px;position:sticky;top:0;align-items:end;background:#13253e;padding:12px 16px;box-shadow:0 5px 16px #04122555}
+select,input,button{background:#091527;color:inherit;font:inherit;width:100%;padding:8px 10px;border-radius:9px;border:1px solid #395777;min-height:42px}
+button,summary{cursor:pointer}button{background:#234e78}
+output{grid-column:1/-1;color:#92e4d7;font-size:.87rem}
+details{border-top:1px solid #2e405b;margin-top:16px;padding-top:12px}
+dd{margin:3px 0 12px}dt{color:#90e0d4}
+footer{padding:24px 0}
+@media(max-width:780px){:root{scroll-padding-top:10px}form:not([hidden]){position:static;grid-template-columns:1fr}main{margin:10px auto}ol{padding-left:20px}.stats div{font-size:.8rem}input,select{font-size:16px}}
+@media print{form:not([hidden]),footer{display:none}article{break-inside:avoid}*{background:white!important;color:black!important}}

@@ -1,0 +1,40 @@
+/* Личный зачёт и отчёт руководителя в разделе преподавателя. */
+.pf-banner,.pf-banner>div,.pf-trend,.pf-radio label{display:flex;align-items:center;gap:12px}
+.pf-banner{justify-content:space-between;border:1px solid #2e5469;border-radius:16px;background:#10273a;padding:15px 20px;flex-wrap:wrap}
+.pf-banner>div>svg,.pf-trend strong,.pf-check>svg{color:var(--mint)}
+.pf-banner p,.pf-track p,.pf-person p,.pf-check p,.pf-facts p{font-size:14px}
+.pf-attention{background:#322b24;border-color:#795d3e}
+.pf-plan,.pf-matrix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.pf-plan{border-radius:20px;border:1px solid #355576;overflow:hidden;background:radial-gradient(ellipse at 9% -10%,#21476a,transparent 58%),linear-gradient(115deg,#11233e,#102338);padding:clamp(18px,2.4vw,32px);align-items:center;gap:25px}
+.pf-next,.pf-facts,.pf-track,.pf-person,.pf-sources,.pf-meter,.pf-radio{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:12px}
+.pf-next h2{font-size:clamp(23px,2.2vw,30px)}
+.pf-facts .tc-metrics>div{background:#142f4b;border:1px solid #284866;padding:10px 12px}
+.pf-facts .tc-metrics>div:last-child{background:#123d42}
+.pf-track,.pf-person{padding:19px;border:1px solid var(--edge);background:var(--paper);border-radius:16px}
+.pf-person{background:#0b182b}
+.pf-track .tc-group{margin-top:5px}
+.pf-state{display:inline-block;font-size:13px;font-weight:550;line-height:1.45;padding:4px 10px;border-radius:12px;color:#c3d6f1;background:#21334c}
+.pf-retry,.pf-due,.pf-help{color:#ffdaaa;background:#442f28}
+.pf-wait,.pf-retained{color:var(--mint);background:#143b3c}
+.tc .pf-check{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start}
+.pf-check>svg{margin-top:3px}
+.pf-miss>svg,.pf-miss b{color:#ffcb98}
+.pf-radio{margin:0;border:1px solid #375072;border-radius:11px;padding:8px 13px;gap:5px}
+.pf-radio legend{padding:0 6px;font-weight:550}
+.tc .pf-radio label{display:flex;flex-direction:row;align-items:center;min-height:38px;cursor:pointer;font-size:14px}
+.tc .pf-radio input,.tc .pf-sources input{appearance:auto;width:18px;height:18px;flex:0 0 18px;accent-color:var(--mint);padding:0}
+.pf-sources p{padding:11px 14px;border:1px solid #2c4360;border-radius:11px;background:#0b182b}
+.pf-sources label:has(:checked){background:#123942;border-color:#438d89}
+.pf-sources label input{margin-top:2px}
+.pf-trend{flex-wrap:wrap;gap:9px}
+.pf-trend strong{font-size:22px}
+.pf-log{display:grid;gap:4px}
+.pf-log>li{font-size:14px}
+.pf-meter{gap:6px}
+.tc :is(#tc-pf-review-output,#tc-pf-help){outline:none;scroll-margin:20px}
+@media(min-width:1131px){.pf-case{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}.pf-case>.tc-stack{position:sticky;top:15px}}
+@media(max-width:1210px){.pf-plan{grid-template-columns:minmax(0,1fr);gap:15px}}
+@media(max-width:740px){.pf-matrix{grid-template-columns:minmax(0,1fr)}.pf-banner{padding:14px}.pf-track,.pf-person{padding:15px}.pf-case{grid-template-columns:minmax(0,1fr)}.pf-banner>button{width:100%;justify-content:center}.tc-top>.tc-tabs button:nth-child(5):last-child{grid-column:1/-1}}
+@media(max-width:450px){.pf-plan{padding:16px}.pf-facts .tc-metrics{gap:7px}.pf-plan .tc-metrics strong{font-size:18px}.pf-facts .tc-metrics>div{padding:8px}.pf-check p{font-size:14px}}
+.pf-decision,.pf-resolution{margin:10px 0;padding:13px;border:1px solid #365173;background:#101e34;color:#e3efff;border-radius:13px;overflow-wrap:anywhere}
+.pf-decision b{color:#62e2c6}.pf-decision small{display:block;color:#b9cfee;line-height:1.55}.pf-resolution>b{color:#86afff}

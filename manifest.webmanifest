@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Порта · Обучение и работа",
+  "short_name": "Порта",
+  "description": "Рабочая среда и наставник",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080f1c",
+  "theme_color": "#080f1c",
+  "icons": [
+    {
+      "src": "./brand.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

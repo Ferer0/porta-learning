@@ -1,0 +1,6 @@
+#portal-loading{position:fixed;inset:0;background:#0a1322;color:#ecf6ff;z-index:50000;display:grid;place-items:center;text-align:center;padding:24px}#portal-loading section{max-width:400px}#portal-loading h1{font-size:2rem;margin:14px auto 8px}#portal-loading p{font-size:1rem;color:#c6d6ef;line-height:1.55}#portal-loading button{padding:10px 24px;color:#0b2643;background:#98d9fa;border-radius:12px}#portal-warning:not([hidden]){position:fixed;bottom:15px;left:5%;right:5%;border-radius:8px;z-index:51000;padding:12px;color:#481d05;background:#ffbc83;font-size:16px}
+.pilot-entry{overflow-y:auto;padding:16px 0;max-height:100dvh}
+.pilot-entry select{width:100%;margin:8px 0 16px;min-height:44px;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:8px;padding:8px;font-size:1rem}
+.pilot-entry a{color:#92cbff}
+.pilot-entry form{max-width:calc(100vw - 32px);overflow-wrap:anywhere}
+.pn-bar [aria-current]{align-self:center;color:inherit;padding-inline:8px}

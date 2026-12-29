@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" fill="none">
+  <defs>
+    <linearGradient id="card" x2=".6" y2="1">
+      <stop stop-color="#fff"/><stop offset=".65" stop-color="#fff"/><stop offset="1" stop-color="#eef4ff"/>
+    </linearGradient>
+    <linearGradient id="strap" x2=".1" y2="1">
+      <stop stop-color="#ffb02e"/><stop offset=".44" stop-color="#ff8521"/><stop offset="1" stop-color="#ff5c17"/>
+    </linearGradient>
+    <linearGradient id="photo" x2=".65" y2="1">
+      <stop stop-color="#ccedff"/><stop offset="1" stop-color="#8cc3ff"/>
+    </linearGradient>
+    <linearGradient id="hair" x2=".8" y2="1">
+      <stop stop-color="#663f36"/><stop offset=".54" stop-color="#3e2e33"/><stop offset="1" stop-color="#202038"/>
+    </linearGradient>
+    <linearGradient id="skin" x1=".2" y1="0" x2=".5" y2="1">
+      <stop stop-color="#ffca98"/><stop offset=".52" stop-color="#ffd6a8"/><stop offset="1" stop-color="#ffac7c"/>
+    </linearGradient>
+    <radialGradient id="palm" cx=".28" cy=".2" r=".88">
+      <stop stop-color="#fff289"/><stop offset=".54" stop-color="#ffda40"/><stop offset=".82" stop-color="#ffc030"/><stop offset="1" stop-color="#ff9928"/>
+    </radialGradient>
+    <clipPath id="crop"><rect x="114" y="91" width="209" height="128" rx="14"/></clipPath>
+    <path id="hand" d="M317 174c4 3 6 1 6-4l-2-65c-.5-23 31-23 32-1l2 48q.5 4 2 .3l2-70c.7-23 33-22 33 1l-1 67q0 4 2 1l5-54c2.4-22 33-19 31 3.5l-5 63q0 4 2 1l5-32c3.5-20 32-16 29 5l-9 68c-4 30-18 46-39 59-5 3-8 9-9 14-13 11-68 5-75-7l-4-10c-4-7-10-12-19-19-22-17-27-50-36-69-11-23 10-37 27-23 7 6 13 17 21 23Z"/>
+    <path id="spark" d="M0-21C2-6 6-2 19 0 6 2 2 6 0 21-2 6-6 2-19 0-6-2-2-6 0-21Z"/>
+  </defs>
+  <g stroke="#172339" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 230c4-48 59-68 58-43-2 30-63 25-35-9q20-27 90-26M320 58c58-46 127-47 117-18-8 21-42-9-9-14q34-4 73 32"
+          stroke-width="2.1" stroke-dasharray="6 8"/>
+    <use href="#spark" transform="translate(36 113) scale(.93)" fill="white"/>
+    <use href="#spark" transform="translate(43 75) scale(.44)" fill="#172339"/>
+    <path d="m101 275-16-3m18-7-10-7m8 27-11 5" stroke-width="3.1"/>
+    <circle cx="69" cy="228" r="4" fill="white" stroke-width="2"/>
+    <g transform="rotate(-10 218 176)">
+      <!-- Woven strap behind the badge. -->
+      <path d="M108 5C77 24 61 119 95 161l33-6c-32-37-26-115 8-144ZM289 27q30 2 41 74l-30 12q-8-51-36-65Z" fill="#ec501c"/>
+      <path d="M83 64q-6 38 6 65m214-94 8 12" stroke="#ff8b23" stroke-width="4"/>
+      <path d="M203 62Q262 17 289 27q12 4 18 11-25 1-76 42Z" fill="url(#strap)"/>
+      <path d="M104 9c16-16 54-3 123 49l-17 20Q138 23 90 30q6-13 14-21Z" fill="url(#strap)"/>
+      <path d="M107 13c14-12 48 2 87 28m40 6q28-16 44-16" stroke="#ffd774" stroke-width="3.8"/>
+      <path d="M99 24q28-12 102 42m39-13 23-12" stroke="#b84718" stroke-width="1.7" stroke-dasharray="4 5"/>
+      <rect x="111" y="72" width="235" height="229" rx="22" fill="#4471cc" stroke="none" opacity=".18"/>
+      <rect x="106" y="68" width="235" height="229" rx="22" fill="#73a8fc"/>
+      <rect x="101" y="61" width="235" height="229" rx="22" fill="url(#card)" stroke-width="3.4"/>
+      <rect x="189" y="72" width="58" height="10" rx="5" fill="#34445f" stroke-width="2.3"/>
+      <path d="M207 55v20q0 6 12 6t12-6V55Z" fill="#8ca7c4"/>
+      <path d="M212 63v11m5-12v14" stroke="#f3faff" stroke-width="3"/>
+      <rect x="202" y="49" width="33" height="15" rx="4" fill="#d2e7fa"/>
+      <path d="M207 54h12" stroke="white" stroke-width="3"/>
+      <path d="M208 47v-6h21v6" stroke-width="2.5" fill="url(#strap)"/>
+      <!-- Portrait. -->
+      <g clip-path="url(#crop)">
+        <rect x="114" y="91" width="209" height="128" fill="url(#photo)" stroke="none"/>
+        <circle cx="218" cy="171" r="72" fill="#edfaff" stroke="none" opacity=".56"/>
+        <g transform="rotate(6 213 155)" stroke-width="2.45">
+          <path d="M236 116c13-23 45-11 41 8-4 21-19 24-37 16" fill="url(#hair)"/>
+          <path d="M255 108c10-4 24 4 19 14m-12-10q6 4 5 10" stroke="#93584a" stroke-width="2.6"/>
+          <path d="M234 113q13-9 23 15l-11 7Z" fill="#ff8124"/>
+          <path d="M180 144c-7-20 3-40 23-43 25-6 46 7 46 30 1 10-3 19-10 28l-46 7Z" fill="url(#hair)"/>
+          <path d="M149 239q4-39 25-47l28-11h23l25 9q20 6 26 49Z" fill="url(#strap)"/>
+          <path d="m164 205 12-9 14-5m-8 14 2 12" stroke="#ffc65d" stroke-width="4"/>
+          <path d="M240 191q20 13 22 42h12q-6-37-34-42Zm1 15-7 15 2 12h9Z" fill="#e84c1b" stroke="none"/>
+          <path d="M189 186c2 29 45 29 46-1" stroke="#a73e1b" stroke-width="1.8"/>
+          <path d="M201 165v14q0 5-5 5c2 21 31 21 32 0q-5 0-5-5v-14Z" fill="url(#skin)"/>
+          <path d="M202 169v11q10 10 20 4v-16Z" fill="#e88762" stroke="none"/>
+          <path d="M187 144c-11-11-18 12 1 14 6 13 13 19 25 19q19-1 26-23c17-6 10-25 2-16q-13-6-15-22-12 17-40 19Z" fill="url(#skin)"/>
+          <path d="M189 136v4q22-3 36-19 6 13 14 18v-1q-11-8-13-19-13 15-37 17Z" fill="#ed9671" stroke="none"/>
+          <path d="M185 149q-1-3-4-2m61-2 2-2m-30 3-1 5 3 1" stroke="#b56550" stroke-width="1.8"/>
+          <path d="M195 139q4-4 9-2m16-3q4-3 9 0" stroke="#462f2c" stroke-width="2.25"/>
+          <g stroke="none">
+            <ellipse cx="201" cy="145" rx="2.6" ry="3.7" fill="#172339"/>
+            <ellipse cx="226" cy="142" rx="2.6" ry="3.7" fill="#172339"/>
+            <ellipse cx="197" cy="154" rx="5.6" ry="3.2" fill="#ff906d"/>
+            <ellipse cx="231" cy="150" rx="5.6" ry="3.2" fill="#ff906d"/>
+          </g>
+          <path d="M205 158q10 3 19-2-1 10-9 10-6 0-10-8Z" fill="white" stroke-width="2.1"/>
+          <circle cx="186" cy="158" r="3.6" fill="#ffcb4b" stroke-width="1.7"/>
+          <circle cx="241" cy="154" r="3.6" fill="#ffcb4b" stroke-width="1.7"/>
+          <path d="M185 126q4-15 19-19m8-1 5 .4" stroke="#a76952" stroke-width="3.3"/>
+          <path d="M190 132q13-3 21-13m30 7q-2-6-7-10" stroke="#241c2c" stroke-width="2.1"/>
+        </g>
+      </g>
+      <rect x="125" y="230" width="111" height="8" rx="4" fill="#405575" stroke="none"/>
+      <rect x="125" y="244" width="139" height="6" rx="3" fill="#adbed7" stroke="none"/>
+      <g stroke-linecap="butt" stroke-width="2">
+        <path d="M127 259v19m9-19v19m6-19v16m9-16v19m4-19v16m9-16v16m4-16v16m9-16v16m9-16v16m4-16v19m11-19v19m9-19v16m11-16v16m5-16v19m9-19v19m5-19v16m10-16v16"/>
+        <path d="M132 259v16m15-16v16m12-16v16m14-16v19m9-19v16m14-16v16m10-16v16m10-16v16m15-16v16m14-16v16" stroke-width="4"/>
+      </g>
+    </g>
+    <!-- A wave, turned towards the badge. -->
+    <g transform="rotate(23 368 180)">
+      <use href="#hand" transform="translate(9 9)" fill="#4471cc" stroke="none" opacity=".2"/>
+      <use href="#hand" transform="translate(3 5)" fill="#e57923" stroke-width="3.4"/>
+      <use href="#hand" fill="url(#palm)" stroke-width="3.5"/>
+      <g stroke="none" fill="#f99b22">
+        <path d="m322 176 7 4q6 5 9 13-7-5-16-8l-11-3Z"/>
+        <path d="M345 97q2 34-1 56-3 8-8 14 9-8 18-10l-3-56ZM386 75q0 53-6 77l9 1q-1-39 1-71Zm36 18q-2 38-9 64l9 7 5-65Zm31 36q0 26-11 58l7 7 9-60Z"/>
+        <path d="M272 176q14 55 35 65l16 16q31 19 78 21-46-10-61-27-51-20-68-75Z"/>
+      </g>
+      <g stroke="#b4561c" stroke-width="2.7">
+        <path d="M317 174q32 16 32 54m-13-41q21-21 56-10m-19-13q18-5 39 5m20 11q-5 39-35 56"/>
+        <path d="M358 153q-6 1-12 5m47-7-1 8m32 3-2 7"/>
+      </g>
+      <path d="M329 146v-33q0-12 7-14m30 21 1-35q0-9 8-10m29 52 2-28q1-6 7-7m22 63 3-20q1-6 6-7M276 168q-2-12 9-12m-5 24 6 14" stroke="#fff9bd" stroke-width="5.2"/>
+      <path d="M365 130v6m-36 20v4" stroke="#fff9bd" stroke-width="5"/>
+    </g>
+    <path d="M336 98q7-32 40-48m-44 23q7-14 21-21M471 220q-8 35-49 54m28-3q16-10 22-24" stroke-width="3.5"/>
+    <use href="#spark" transform="translate(482 99)" fill="white"/>
+    <use href="#spark" transform="translate(454 73) scale(.48)" fill="#172339"/>
+    <use href="#spark" transform="translate(430 292) scale(.49)" fill="white" stroke-width="4"/>
+  </g>
+</svg>

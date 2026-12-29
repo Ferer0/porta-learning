@@ -1,0 +1,68 @@
+/* Разбор одного пункта в «Проверке работы» */
+.mk-lesson-link { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; margin-bottom: 15px }
+.mk-lesson-link a { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; color: #b6d6ff; font-size: 14px }
+.mk-lesson-link a:hover { text-decoration: underline }
+.wk-page .mk-start {
+  min-height: 42px; text-align: left; color: #a4e7de; background: #19394175;
+  border-color: #346068; font-size: 14px; padding: 9px 13px;
+}
+.wk-page .mk-start:hover { background: #20494c; border-color: #528b92 }
+.wk-page .wk-item .mk-start { margin-top: 12px }
+.mk-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 12px; margin-top: 12px }
+.wk-page .mk-actions .plain, .wk-page .mk-return, .mk-correction .plain {
+  color: #add1ff; min-height: 44px; margin: 0; padding: 8px 6px; font-size: 14px;
+}
+.mk-lesson, .mk-correction { color: #c9daf1; overflow-wrap: anywhere; line-height: 1.55 }
+.mk-lesson h1 { margin: 5px 0 20px; font-size: clamp(24px, 3vw, 32px); color: var(--text) }
+.mk-grid { display: grid; align-items: start; grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr); gap: 16px }
+.mk-grid > section, .mk-correction {
+  display: grid; gap: 14px; padding: clamp(16px, 2vw, 23px); min-width: 0;
+  border-radius: 17px; border: 1px solid #2a4265; background: #101f36;
+}
+.mk-grid h2, .mk-correction h2, .mk-success b, .mk-note {
+  display: flex; align-items: center; gap: 9px; font-size: 17px; color: #cbe0ff; margin: 0;
+}
+.mk-quote small { display: block; margin-bottom: 4px }
+.mk-lesson blockquote, .mk-correction blockquote {
+  margin: 0; padding: 3px 0 3px 13px; white-space: pre-line; font-variant-numeric: tabular-nums;
+  border-left: 2px solid #84afea; color: var(--text); font-size: 15px;
+}
+.mk-grid .mk-task { border-color: #336064; background: linear-gradient(130deg, #12344170, #0e1e33 80%) }
+.mk-task h2, .mk-success b { color: #93e8d8 }
+.mk-lesson .mk-story { color: #ebf4ff; font-size: 16px; font-variant-numeric: tabular-nums }
+.mk-form, .mk-back { display: grid; gap: 15px; min-width: 0 }
+.mk-form label, .mk-form legend { font-size: 15px }
+.mk-form legend { padding: 0 }
+.mk-form .mk-number input { color: var(--text); font-size: 16px }
+.mk-options { padding: 0; border: 0; min-width: 0; margin: 0 }
+.mk-options label {
+  min-height: 46px; flex-direction: row; align-items: center; gap: 11px; margin-top: 7px;
+  border: 1px solid #2e4566; padding: 10px 12px; border-radius: 11px; background: #13253f; cursor: pointer;
+}
+.mk-options label:hover { background: #1b3555 }
+.mk-options label:has(:checked) { color: #f0ffff; background: #173c45; border-color: #4badab }
+.mk-options input[type=radio] { flex: 0 0 18px; width: 18px; height: 18px; min-height: 0; padding: 0; margin: 0; accent-color: var(--aqua) }
+.mk-lesson .mk-actions { margin-top: 0 }
+.mk-lesson .primary { min-height: 44px }
+.mk-success, .mk-feedback {
+  padding: 13px 15px; background: #18375b; color: #d3e8ff; border-radius: 11px; font-size: 14px;
+}
+.mk-feedback.again { background: #3a3027; color: #ffdaac }
+.mk-success { display: grid; gap: 5px; background: #153b3e; color: #d1f6ee }
+.mk-lesson [tabindex]:focus-visible { outline: 2px solid var(--light); outline-offset: 4px }
+.mk-note { color: var(--muted); font-size: 13px; margin-top: 15px; align-items: baseline }
+.mk-correction { margin-bottom: 16px; gap: 8px; font-size: 14px; padding: 16px 18px }
+.mk-correction .plain { justify-self: start }
+.large-type .mk-form :is(label,legend,input), .large-type .mk-lesson blockquote { font-size: 17px }
+@media (max-width: 760px), (min-width: 901px) and (max-width: 1000px) {
+  .mk-grid { grid-template-columns: minmax(0, 1fr) }
+}
+@media (max-width: 660px) {
+  .mk-grid { gap: 11px }
+  .mk-grid > section { gap: 11px }
+  .mk-actions { gap: 5px 9px }
+  .wk-page .mk-start { min-height: 44px; width: 100%; justify-content: flex-start }
+  .wk-page .mk-actions .primary { width: 100% }
+  .wk-page .mk-actions .plain { padding-inline: 3px }
+  .mk-lesson h1 { margin-bottom: 15px }
+}

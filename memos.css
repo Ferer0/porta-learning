@@ -1,0 +1,68 @@
+.memo-page{container-type:inline-size}
+.memo-head,.memo-toolbar{flex-wrap:wrap}
+.memo-lead{font-size:16px;color:var(--muted);margin:12px 0 24px}
+.memo-head .row,.memo-actions,.memo-card .row{gap:8px}
+.memo-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-block:1px solid var(--line)}
+.memo-meta,.memo-caption{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;font-weight:500;overflow-wrap:anywhere}
+.memo-meta svg,.memo-check svg{flex-shrink:0}
+#memo-search{width:min(100%,258px);min-height:38px;padding:8px 12px;font-size:14px}
+.memo-page h2{display:flex;gap:10px;align-items:center;margin:30px 0 16px;font-size:20px}
+.memo-page h2 span{color:var(--muted);font-size:14px;font-weight:500}
+.memo-page .memo-hint,.memo-page .memo-empty{color:var(--muted);font-size:14px;max-width:680px;margin-bottom:16px}
+.memo-empty{padding-block:28px}
+
+.memo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,370px),1fr));gap:16px}
+.memo-card,.memo-sample{padding:22px;border-radius:18px;border:1px solid var(--line);background:var(--panel)}
+.memo-card{display:flex;flex-direction:column;gap:10px;min-width:0}
+.memo-card h3{font-size:18px;line-height:1.35}
+.memo-card>p{font-size:14px;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.memo-card>.row{margin-top:auto;padding-top:10px}
+.memo-card .button{padding-inline:11px;gap:7px}
+.memo-card .memo-pending{color:#f0c484}
+.memo-card .memo-published{color:#8fdbc6}
+
+.memo-sample{display:grid;grid-template-columns:minmax(0,36%) 1fr;gap:15px 32px;padding:clamp(20px,4cqw,38px);
+  background:radial-gradient(ellipse at 0 0,#528bff25,transparent 58%),linear-gradient(120deg,#528bff09,transparent),var(--panel);
+  border-color:#528bff40}
+.memo-caption{color:#a7c7ff;align-self:end}
+.memo-sample .memo-content{display:contents}
+.memo-sample h3{font-size:clamp(22px,3cqw,27px);letter-spacing:-.6px;line-height:1.25}
+.memo-sample ol{grid-area:1/2/3/3;align-self:center}
+.memo-content ol{list-style:none;padding:0;display:grid;gap:14px;margin:0;counter-reset:memo-step}
+.memo-content li{position:relative;padding-left:40px;margin:0;line-height:1.55;min-height:28px;display:flex;align-items:center;overflow-wrap:anywhere;counter-increment:memo-step}
+.memo-content li::before{content:counter(memo-step);position:absolute;left:0;top:0;width:27px;height:27px;display:grid;place-items:center;
+  background:#528bff22;border:1px solid #528bff2b;color:#b1ccff;border-radius:9px;font-size:13px;font-weight:600;line-height:1}
+.memo-check{display:flex;gap:10px;color:#a6c8ff;border-top:1px solid #9bb9ee29;margin-top:8px;padding-top:18px;grid-column:1/-1}
+.memo-check svg{margin-top:2px}
+.memo-check b{font-size:14px}
+.memo-check p{color:var(--muted);font-size:14px;margin:4px 0 0;line-height:1.55}
+
+dialog .memo-content{margin:0 0 20px}
+dialog .memo-content h3{font-size:20px;margin:0 0 18px}
+dialog .memo-check{margin-top:18px;padding-top:14px}
+dialog .memo-content li{color:var(--text)}
+.large-type :is(.memo-content li,.memo-check p,#memo-form textarea){font-size:18px;line-height:1.6}
+.memo-file{position:relative;display:inline-flex;flex-direction:row;align-items:center;justify-content:center;cursor:pointer;overflow:hidden}
+.memo-file input{position:absolute;inset:0;opacity:0;cursor:pointer;min-height:0;height:100%}
+.memo-file:focus-within{outline:2px solid #8cb4ff;outline-offset:3px}
+dialog:has(#memo-form){width:min(94vw,600px)}
+#memo-form{gap:13px}
+#memo-form label{gap:5px}
+#memo-form textarea{padding-block:8px;line-height:1.4}
+#memo-proposal .inline{align-items:flex-start;line-height:1.5}
+#memo-proposal input{margin-top:3px}
+@container (max-width:630px){
+  .memo-sample{display:block}
+  .memo-sample h3{margin:14px 0 20px}
+  .memo-sample .memo-check{margin-top:18px}
+  .memo-toolbar #memo-search{width:100%;font-size:16px}
+  .memo-head,.memo-head .row{width:100%}
+  .memo-head .primary,.memo-head .button{flex:auto}
+  .memo-page .memo-head button{padding:10px 12px;font-size:14px;min-height:43px}
+  .memo-card{padding:18px}
+  .memo-card .row button{min-height:42px}
+}
+@media(max-width:520px){
+  .memo-actions .tool{width:42px;height:42px}
+  .memo-actions .primary,.memo-actions .button,#memo-proposal .row button,#memo-import .row>*{flex:1 1 100%;min-height:44px}
+}

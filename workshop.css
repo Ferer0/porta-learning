@@ -1,0 +1,34 @@
+/* Три практикума преподавателя. */
+.tc .ws-steps,.ws-head,.ws-comparison,.ws-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tc .ws-steps{padding:0;gap:6px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tc .ws-steps li{display:flex;align-items:center;margin:0;gap:9px;padding:12px;border-radius:12px;border:1px solid var(--edge);background:#101b30;font-weight:550;font-size:14px}
+.ws-steps span,.ws-code{display:inline-grid;place-items:center;min-width:24px;border-radius:50%;height:24px;background:#1f3654;color:var(--sky);font-size:13px;font-variant-numeric:tabular-nums}
+.ws-code{margin-right:9px}
+.tc .ws-steps [aria-current]{background:#123a40;border-color:#3a907e;color:#b8f5e8}
+.tc .ws-steps [aria-current] span,.ws-steps .is-done span{color:#102436;background:var(--mint)}
+.tc .ws-panel{background:linear-gradient(130deg,#142c40,#101d31 75%);border-color:#284860}
+.ws-path{display:grid;gap:6px}
+.ws-path b{color:var(--mint);margin-top:7px}
+.tc .ws-options{gap:7px}
+.ws-options .tc-tabs{width:fit-content}
+.tc .tc-field select{display:block;width:100%;max-width:100%;min-height:44px;background:#0a192e;color:#e3efff;border:1px solid #3c5374;border-radius:10px;padding:9px 10px;font:inherit;font-size:16px;text-overflow:ellipsis}
+.tc .tc-field select:focus-visible{outline:2px solid var(--mint);outline-offset:1px}
+.tc .ws-turn,.ws-column{display:grid;gap:10px;padding:16px;background:#0c192c;border:1px solid var(--edge);border-radius:16px;align-content:start}
+.ws-comparison{grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr))}
+.ws-chip{width:fit-content;display:inline-flex;font-size:13px;border-radius:20px;padding:4px 11px;background:#193f42;color:#8cebd9}
+.ws-check{background:#402f25;color:#ffd2a9}
+.ws-match{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--ink)}
+.ws-match svg{color:var(--mint)}
+.ws-miss svg,.ws-miss{color:#ffc792}
+.ws-column dl{margin:0;padding:10px 0;border-block:1px solid var(--edge)}
+.ws-column dl div{display:flex;justify-content:space-between;font-size:14px}
+.ws-column dt{color:#aec2de}
+.ws-column dd{margin:0;font-variant-numeric:tabular-nums}
+.tc [id^=tc-ws-]:not(textarea,select){scroll-margin-block:22px;outline:none}
+#tc-ws-results:empty,#tc-ws-res:empty{display:none}
+.tc fieldset.ws-lab{align-items:start;padding:0;border:0;margin:0;min-inline-size:0}
+.ws-lab:disabled{opacity:.8}
+@media(min-width:1051px){.ws-layout:has(#tc-ws-text),.ws-layout:has(#tc-ws-review){grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}}
+@media(max-width:970px){.tc .ws-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ws-head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:690px){.tc .ws-steps li{padding:8px;gap:6px;font-size:13px}.ws-options .tc-tabs{width:100%}.ws-turn,.ws-column{padding:12px}.tc-top>.tc-tabs button{font-size:13px;padding:7px 5px;text-align:center}.tc-top>.tc-tabs button:nth-child(9):last-child{grid-column:1/-1}}
+@media(max-width:380px){.ws-values{grid-template-columns:minmax(0,1fr)}}

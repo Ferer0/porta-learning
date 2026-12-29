@@ -1,0 +1,48 @@
+.pn-signals {
+  --ps-accent:#62e2c6;--ps-soft:#afc4e0;--ps-edge:#304661;
+  box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;
+  max-width:1100px;width:100%;margin:auto;padding:clamp(16px,3vw,36px);
+  color:#ecf4ff;line-height:1.55;color-scheme:dark;overflow-wrap:anywhere;container-type:inline-size
+}
+.pn-signals * {box-sizing:border-box}
+.pn-signals :is(h1,h2,h3,p) {margin:0;color:inherit}
+.pn-signals :is(h1,h2,h3) {line-height:1.25;letter-spacing:-.025em}
+.pn-signals h1 {font-size:clamp(1.7rem,3vw,2.25rem)}
+.pn-signals h2 {font-size:1.25rem}
+.pn-signals h3 {font-size:1.1rem}
+.pn-signals .ps-kicker {font-weight:600;color:var(--ps-accent);font-size:.87rem;margin-bottom:6px}
+.pn-signals :is(section,article) {display:grid;gap:12px;min-width:0;align-content:start;background:#102039;border:1px solid var(--ps-edge);border-radius:18px;padding:clamp(14px,2.4vw,25px)}
+.pn-signals .ps-grid,.pn-signals .ps-metrics {display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pn-signals .ps-metrics {grid-template-columns:repeat(4,minmax(0,1fr))}
+.pn-signals .ps-metrics>div {border-top:2px solid #4774af;padding:12px 0}
+.pn-signals .ps-metrics strong {color:#b4ceff;font-size:clamp(1.35rem,3vw,2rem);font-variant-numeric:tabular-nums;line-height:1.2}
+.pn-signals p {font-size:.96rem;color:#d9e7fc}
+.pn-signals small {display:block;color:var(--ps-soft);font-size:.86rem}
+.pn-signals .ps-line,.pn-signals form {display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.pn-signals .ps-line span {color:var(--ps-accent);font-size:.88rem}
+.pn-signals :is(h1,h2,h3) {margin-right:auto}
+.pn-signals form {align-items:end}
+.pn-signals form label {flex:1 1 152px}
+.pn-signals label {display:grid;gap:6px;min-width:0;font-size:.92rem;color:#cfdef5}
+.pn-signals label.ps-check {display:flex;align-items:center;flex-basis:240px;padding:8px 0}
+.pn-signals input[type=checkbox] {width:18px;height:18px;flex-shrink:0;accent-color:var(--ps-accent)}
+.pn-signals :is(input:not([type=checkbox]),select,button) {
+  font:inherit;font-size:.92rem;line-height:1.3;padding:10px 13px;border-radius:11px;min-height:42px;width:100%;
+  min-width:0;color:#edf4ff;background:#0a192d;border:1px solid #405b7f
+}
+.pn-signals button {width:fit-content;max-width:100%;height:auto;white-space:normal;background:#172b45;color:#d7e6ff;font-weight:580;cursor:pointer}
+.pn-signals button.ps-primary {background:var(--ps-accent);color:#082927;border-color:var(--ps-accent)}
+.pn-signals button:hover {border-color:#86afff;filter:brightness(1.1)}
+.pn-signals :is(input,select,button,summary):focus-visible {outline:3px solid #86afff;outline-offset:3px}
+.pn-signals[aria-busy=true] button {cursor:wait;opacity:.65}
+.pn-signals details {padding:10px 0 0;border:0;border-top:1px solid var(--ps-edge);background:none}
+.pn-signals details>* {margin-block:8px}
+.pn-signals summary {color:#9fc1ff;cursor:pointer}
+.pn-signals .ps-note,.pn-signals .ps-notice {border-left:3px solid var(--ps-accent);padding:10px 14px;background:#133541;border-radius:0 10px 10px 0;color:#dcfcf6}
+.pn-signals .ps-notice:empty {display:none}
+@container(max-width:670px) {
+  .pn-signals .ps-grid {grid-template-columns:minmax(0,1fr)}
+  .pn-signals .ps-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pn-signals :is(input:not([type=checkbox]),select) {font-size:16px}
+  .pn-signals .ps-period h2 {width:100%}
+}

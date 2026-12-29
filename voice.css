@@ -1,0 +1,18 @@
+.compose-tools:has(> .voice-mic){flex-wrap:wrap}
+.voice-mic{flex:0 0 40px;height:40px;margin-inline-start:auto;border-radius:13px;border:1px solid #528bff40;background:#528bff10;color:#a6c6ff}
+.voice-mic ~ .send{margin-left:0}
+.voice-mic:hover:not(:disabled),.voice-read:hover{color:#fff;background:#528bff33}
+.voice-mic[aria-pressed=true],.voice-mic[aria-pressed=true]:hover{color:#fff;background:#3269d6;border-color:#528bff;box-shadow:0 0 0 3px #528bff24}
+.voice-read[aria-pressed=true]{background:#528bff24;color:#a6c6ff}
+:is(.voice-mic,.voice-read)[aria-pressed=false] svg:last-child,
+:is(.voice-mic,.voice-read)[aria-pressed=true] svg:first-child{display:none}
+:is(.voice-mic,.voice-read) svg:last-child{fill:currentColor}
+#voice-status{order:1;flex:0 0 100%;display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#c0d8ff}
+#voice-status:empty{position:absolute;height:0;width:0;overflow:hidden}
+#voice-status:not(:empty)::before{content:"";flex:0 0 7px;height:7px;border-radius:50%;background:#79a6ff;box-shadow:0 0 0 3px #528bff24;margin-left:4px}
+dialog > .voice-choice{display:flex;flex-direction:row;align-items:center;gap:12px;cursor:pointer;margin:12px 0}
+dialog > .voice-choice small{display:block;margin-top:4px}
+@media(max-width:390px){
+  .compose-tools:has(> .voice-mic){column-gap:5px}
+  .voice-mic{border-radius:12px}
+}

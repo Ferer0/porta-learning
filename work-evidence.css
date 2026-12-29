@@ -1,0 +1,53 @@
+/* У наличия фрагмента нейтральная метка. Ошибки видны и без цвета. */
+.wk-page .found { --hue: #aacaff }
+.wk-page .wk-grid>section{min-width:0;background:#101e34;color:#eef6ff;border:1px solid #2a4262;border-radius:16px;padding:16px}
+.wk-page .wk-grid>section:first-child .wk-heading b{color:#86afff}
+.wk-page .wk-grid>section:last-child .wk-heading b{color:#62e2c6}
+.wk-page .wk-piece{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%}
+.wk-page .wk-piece .wk-heading{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.wk-page .wk-piece .plain{color:#c4d9f9;padding:5px 9px}
+.wk-page .wk-grid :is(input,textarea,img,audio,video){max-width:100%;min-width:0}
+.wk-page .wk-grid :is(button,input,textarea):focus-visible{outline:2px solid #62e2c6;outline-offset:2px}
+@media(max-width:720px){.wk-page .wk-grid{grid-template-columns:minmax(0,1fr)}.wk-page .wk-grid>section{padding:12px}}
+.wk-page .conflict { --hue: #ffafb2 }
+.wk-page .learn-title .row { flex-wrap: wrap }
+.wk-page .wk-detail { display: block; margin: 7px 0 0 3px; color: #a7bddb; font-size: 13px; line-height: 1.4 }
+.wk-page .wk-item :is(h3,p), .wk-numbers { overflow-wrap: anywhere }
+.wk-retry {
+  margin: 0 0 17px; padding: 12px 16px; border-left: 3px solid #6fa7fa;
+  background: #19335775; color: #cee1ff; line-height: 1.55; font-size: 14px;
+}
+.wk-numbers { display: grid; gap: 10px; margin-bottom: 24px }
+.wk-numbers .between { gap: 8px; flex-wrap: wrap }
+.wk-numbers h2, .wk-page .wk-coverage { font-size: 18px; letter-spacing: -.3px }
+.wk-page .wk-coverage { margin-bottom: 12px }
+.wk-numbers .wk-flag { color: #ffafb2; font-size: 14px; font-weight: 600 }
+.wk-fact {
+  padding: 15px 19px; min-width: 0; border: 1px solid #304762; border-radius: 15px; line-height: 1.5;
+  font-size: 14px; background: #0e1b31; color: #c9d9f1;
+}
+.wk-fact.conflict { border-color: #784553; background: #34202e55 }
+.wk-fact.manual { border-color: #745734; --hue: var(--amber) }
+.wk-fact h3, .wk-fact summary { display: flex; align-items: center; gap: 9px; color: var(--hue,#bad3fa); font-size: 15px; font-weight: 600 }
+.wk-fact svg { flex: none }
+.wk-fact.agrees { padding-block: 0 }
+.wk-fact.agrees[open] { padding-bottom: 15px }
+.wk-fact summary { cursor: pointer; min-height: 46px; list-style: none }
+.wk-fact summary::-webkit-details-marker { display: none }
+.wk-fact summary svg:last-child { margin-left: auto }
+.wk-fact[open] summary svg:last-child { transform: rotate(180deg) }
+.wk-fact blockquote {
+  margin: 9px 0; padding: 5px 12px; color: #ecf4ff; border-left: 2px solid var(--hue,#91baf4);
+  font-variant-numeric: tabular-nums;
+}
+.wk-fact .wk-proof { margin: 9px 0; color: #b6c8e3; white-space: pre-line }
+.wk-fact .wk-proof b { margin-right: 5px; font-size: 13px }
+.wk-fact .plain { padding: 8px 0; margin: 6px 0 -7px; color: #a6cdff }
+@media (max-width: 620px) {
+  .wk-page .learn-title .row { width: 100%; gap: 6px }
+  .wk-page .learn-title .row button { flex: 1 1 125px; justify-content: center; padding-inline: 8px; font-size: 13px; min-height: 44px }
+  .wk-page .wk-detail { display: inline-block; margin: 5px 0 0 8px }
+  .wk-numbers h2 { font-size: 17px }
+  .wk-fact { padding-inline: 14px }
+  .wk-fact .plain { min-height: 44px }
+}

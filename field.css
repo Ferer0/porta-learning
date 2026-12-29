@@ -1,0 +1,79 @@
+/* Смена, совместная практика и передача работы */
+.fd{--fd-accent:#7ee7ce;--fd-edge:#2b3c58;display:grid;align-content:start;gap:14px;min-width:0;color:var(--text);line-height:1.55;overflow-wrap:anywhere}
+.fd-shell{width:min(100%,1050px);margin:auto;padding:28px clamp(18px,4vw,48px) 70px}
+.fd :is(h1,h2,h3,p,form,fieldset,ol,ul){margin:0}
+.fd h1{font-size:clamp(23px,3vw,30px);letter-spacing:-.03em}
+.fd h2{font-size:clamp(19px,2.4vw,24px);line-height:1.25;letter-spacing:-.02em}
+.fd h3{display:flex;align-items:center;gap:10px;font-size:17px;line-height:1.4}
+.fd h3 svg{color:var(--fd-accent);flex:none}
+.fd p,.fd span{color:var(--muted)}
+.fd small,.fd-line span{font-size:13px;color:var(--muted)}
+.fd small{display:block}
+.fd a{color:var(--light)}
+.fd-grid,.fd-stats{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.fd-stats{grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:7px}
+.fd-stats>div{border:1px solid var(--fd-edge);border-radius:12px;padding:13px;background:#0f1b30}
+.fd-stats b{display:block;font-size:24px;color:var(--fd-accent)}
+.fd-card,.fd-hero{display:grid;gap:12px;min-width:0;background:linear-gradient(155deg,#14223b,#101b30);border:1px solid var(--fd-edge);border-radius:18px;padding:clamp(15px,2.4vw,23px)}
+.fd-hero{padding:clamp(18px,3.8vw,32px);grid-template-columns:minmax(0,1fr) minmax(155px,26%);gap:22px;border-color:#3e5879;background:radial-gradient(ellipse at 92% -45%,#24695899,transparent 71%),linear-gradient(115deg,#182f56,#102039)}
+.fd-hero>div{display:grid;gap:12px;align-content:center}
+.fd-hero small{color:#a7e6d9;font-weight:600}
+.fd-hero h2{font-size:clamp(24px,3vw,32px)}
+.fd-hero>div:last-child .fd-actions{display:grid;grid-template-columns:1fr 1fr}
+.fd-hero>div:last-child button{padding:9px 5px}
+.fd-hero>div:last-child .primary{background:#a5ebd8;color:#0d2b37}
+.fd-tabs,.fd-actions,.fd-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0}
+.fd-tabs{border-bottom:1px solid var(--fd-edge);gap:3px;padding-bottom:10px;margin-bottom:4px}
+.fd-tabs .plain{color:var(--muted);font-weight:600;padding:9px 13px;border-radius:11px}
+.fd-tabs button[aria-pressed=true]{color:#eaf3ff;background:#244373}
+.fd-links{justify-content:center;gap:14px;margin:6px 0}
+.fd-links .plain{color:var(--muted);padding:6px 10px}
+.fd button,.fd-links button{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+.fd button svg,.fd-links button svg{flex-shrink:0}
+.fd button:hover,.fd-links button:hover{filter:brightness(1.13)}
+.fd .fd-card>.fd-actions:last-child{align-self:end}
+.fd-line,.fd-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.fd-line>div:first-child{display:grid;min-width:0;gap:3px}
+.fd-line+.fd-line{border-top:1px solid var(--fd-edge);padding-top:13px}
+.fd-line>button{flex:none}
+.fd-bar progress{accent-color:var(--fd-accent);flex:1;min-width:0;height:12px}
+.fd .fd-info{border-radius:11px;background:#153248;border-left:3px solid #61cab5;padding:12px 14px;color:#dcf4f4}
+.fd .fd-text{color:#d7e3f7;white-space:pre-wrap;margin:4px 0}
+.fd summary{cursor:pointer;color:var(--light);padding:7px 0}
+.fd details[open]>*+*{margin-top:9px}
+.fd form,.fd fieldset,.fd label{display:grid;gap:9px;min-width:0}
+.fd fieldset{padding:0;border:0}
+.fd legend{font-weight:600;padding:0 0 8px}
+.fd input:not([type=radio],[type=checkbox]),.fd select,.fd textarea{width:100%;min-width:0;max-width:100%;padding:11px 12px;border:1px solid #3a526f;border-radius:10px;font:inherit;color:var(--text);background:#0b1528}
+.fd select{white-space:normal}
+.fd textarea{min-height:60px;resize:vertical}
+.fd label.fd-pick{display:flex;flex-direction:row;align-items:flex-start;gap:11px;cursor:pointer;background:#101d33;border:1px solid #304762;border-radius:12px;margin:0;padding:12px}
+.fd .fd-pick span{color:#e5eefe}
+.fd .fd-pick input{width:17px;height:17px;flex-shrink:0;margin:3px 0 0;accent-color:var(--light)}
+.fd-pick:has(:checked){border-color:#739fee!important;background:#1a335c!important}
+.fd :focus-visible,.fd-links :focus-visible{outline:2px solid #9ed5ff;outline-offset:3px}
+.fd-tools{margin:12px 0 4px;gap:6px;font-size:14px}
+.fd-tools>strong{color:var(--fd-accent)}
+.fd-tools .fd-card{padding:13px;gap:6px}
+.fd-tools summary{font-size:13px}
+.from-tutor[data-shift-anchor]:focus{outline:2px solid #446fa3;outline-offset:3px}
+dialog:has(.fd){width:min(94vw,610px);max-height:91dvh}
+@media(max-width:850px){
+  .fd-hero{grid-template-columns:1fr}
+  .fd-hero>div:last-child .fd-actions{display:flex}
+  .fd-hero>div:last-child button{padding:9px 11px}
+}
+@media(max-width:620px){
+  .fd-shell{padding:17px 14px 90px}
+  .fd-grid{grid-template-columns:minmax(0,1fr)}
+  .fd-line{flex-wrap:wrap}
+  .fd-tabs .plain{padding:9px 10px;font-size:14px}
+  .fd-hero>div:last-child .fd-actions{gap:6px}
+  .fd-hero>div:last-child button{padding:9px 8px;font-size:13px}
+  .fd-actions>button,.fd-grid>button{min-height:42px}
+  .fd-links{gap:1px}
+  .fd-links .plain{padding:7px;font-size:13px}
+  dialog:has(.fd){padding:17px}
+  .fd .fd-hero,.fd .fd-card{border-radius:15px}
+  .fd label input,.fd label select,.fd label textarea{font-size:16px}
+}

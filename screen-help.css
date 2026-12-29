@@ -1,0 +1,17 @@
+/* Тренажёр 1С в окне «Интеграции». */
+.conn-screen{min-width:0;overflow-wrap:anywhere}
+.conn-screen fieldset{margin:0;border:0;padding:0;min-width:0}
+.conn-screen legend{padding:0;margin:0 0 8px;font-size:14px;font-weight:600}
+.conn-screen .conn-choices span{min-height:40px}
+.conn-screen dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;margin:0;padding:16px;border:1px solid var(--line);border-radius:14px;background:#528bff0d;font-size:14px}
+.conn-screen dt{color:var(--muted)}
+.conn-screen dd{margin:0;font-weight:500}
+.conn-screen summary{cursor:pointer;color:var(--blue);font-size:14px;padding:4px 0}
+.conn-screen summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.conn-screen details pre{margin-top:8px;overflow-wrap:anywhere}
+.conn-screen .conn-consent{flex-direction:row;align-items:flex-start;line-height:1.45;cursor:pointer}
+.conn-screen .conn-consent input{margin-top:2px}
+@media(max-width:470px){
+  .conn-screen dl{padding:12px;gap:8px 12px;font-size:13px}
+  .conn-screen .row button{flex:1 1 124px}
+}

@@ -1,0 +1,24 @@
+dialog:has(#brief-form){width:min(94vw,670px)}
+#brief-form{gap:15px;grid-template-columns:minmax(0,1fr)}
+#brief-form .brief-intro{font-size:14px}
+.brief-caption,.brief-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brief-caption label{font-weight:600;gap:2px;font-size:15px}
+.brief-caption small{font-weight:400}
+.brief-caption button{font-size:13px;color:#bed9ff}
+#brief-form textarea{display:block;margin-top:8px;min-height:110px;height:clamp(124px,24dvh,230px);font-size:16px;line-height:1.5}
+#brief-form textarea::placeholder{color:#8fa4c4}
+#brief-form .pref-row{padding:0 0 14px}
+#brief-form .pref-row input{flex-shrink:0;cursor:pointer}
+.brief-safety{display:flex;align-items:flex-start;gap:9px;margin-top:10px}
+.brief-safety svg{color:#91bdff;margin-top:1px}
+.brief-foot small{flex:1 1 235px}
+.brief-foot button{min-height:42px}
+.large-type #brief-form textarea{font-size:18px}
+@media(max-width:520px){
+  #brief-form{gap:12px}
+  .brief-caption,.brief-foot{gap:8px}
+  .brief-caption button,.brief-foot button{width:100%}
+  .brief-caption button{min-height:38px}
+  #brief-form .pref-row{gap:10px}
+  #brief-form textarea{height:clamp(120px,22dvh,180px)}
+}

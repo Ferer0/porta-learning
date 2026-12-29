@@ -1,0 +1,118 @@
+/* Карьерный маршрут занимает только ширину своей колонки в карте. */
+.car {
+  container: career / inline-size;
+  --car-mint:#7de1ce;
+  --car-link:#355884;
+  border:1px solid #2a456a;
+  background:radial-gradient(ellipse at 5% 0%,#1d4e805c,transparent 58%),linear-gradient(125deg,#10213b,#0d192c 80%);
+  border-radius:19px;
+  margin:20px 0 0;
+  padding:clamp(15px,2.4vw,25px);
+  overflow-wrap:anywhere;
+}
+.car-head,.car-foot,.car-quick,.car-help,.car-progress,.car-actions,.car-transition,.car-heading {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:space-between;
+}
+.car-heading {flex:1 1 270px;flex-wrap:nowrap;justify-content:flex-start;min-width:0}
+.car-heading>div,.car-skill>div,.car-transition>div {min-width:0}
+.car-icon {display:grid;place-items:center;flex:none;width:44px;height:44px;border:1px solid #39608b;border-radius:14px;background:#1a3960;color:#a6d2ff}
+.car h2 {margin:0;font-size:21px}
+.car p {color:#bacde8;font-size:14px;line-height:1.45;margin:5px 0 0}
+.car-head .button,.car-choice {background:#162e50;border:1px solid #345683;color:#d4e7ff}
+.car-quick {margin-top:17px;gap:8px;justify-content:flex-start}
+.car-quick small {margin-right:5px}
+.car-choice {font-size:14px;border-radius:20px;min-height:38px;line-height:1.35;padding:7px 13px;text-align:left;flex-direction:row-reverse}
+.car-choice svg {color:#91bdff}
+.car-choice:hover,.car-head .button:hover {background:#234772;border-color:#587db4}
+.car-progress {margin-top:20px;gap:15px;justify-content:flex-start;font-size:14px;color:#bed3f0}
+.car-progress b {color:#e2eeff;font-variant-numeric:tabular-nums}
+.car-progress progress {appearance:none;height:6px;min-width:0;flex:1 1 90px;background:#294260;border:none;border-radius:10px;overflow:hidden}
+.car-progress progress::-webkit-progress-bar {background:#294260}
+.car-progress progress::-webkit-progress-value {background:linear-gradient(90deg,#6a9dff,#7de1ce);border-radius:10px}
+.car-progress progress::-moz-progress-bar {background:#7de1ce}
+.car-path {display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;list-style:none;padding:0;margin:19px 0 14px}
+.car-path li {position:relative;min-width:0}
+.car-path li:not(:last-child)::after {
+  content:"";
+  position:absolute;
+  left:calc(50% + 17px);
+  width:calc(100% - 34px);
+  height:2px;
+  top:25px;
+  pointer-events:none;
+  background:var(--car-link);
+}
+.car-node {
+  width:100%;
+  height:100%;
+  flex-direction:column;
+  justify-content:flex-start;
+  text-align:center;
+  gap:5px;
+  padding:8px 6px 12px;
+  line-height:1.28;
+  font-size:14px;
+  color:#bfd0e9;
+  border-radius:13px;
+  border:1px solid transparent;
+}
+.car-node b {max-width:100%;text-wrap:balance;line-height:1.35}
+.car-node:hover {background:#203856}
+.car-node[aria-pressed=true] {border-color:#4775af;background:linear-gradient(#1b3964,#142c4e);color:#fff}
+.car-dot {display:grid;place-items:center;width:34px;height:34px;background:#142b49;border:1px solid #42648d;border-radius:50%;font-weight:600;position:relative;color:#a4c9ff}
+.car-node[aria-pressed=true] .car-dot {color:#fff;background:#3269e0;border-color:#80afff;box-shadow:0 0 0 4px #5789f724}
+.car-node.is-done .car-dot {border-color:#499f9b;background:#154447;color:var(--car-mint)}
+.car-caption {font-size:12px;margin-top:4px;color:#a9c5eb;font-variant-numeric:tabular-nums}
+#car-stage {border:1px solid #29415e;border-radius:14px;background:#0b172b;padding:17px 19px}
+.car-transition {gap:7px}
+.car-transition h3 {display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:4px 0 0;font-size:17px;line-height:1.4}
+.car-transition h3 span,.car-transition h3 svg {color:var(--muted);font-weight:400}
+.car-transition small {font-size:13px;color:#a6caff}
+.car-skill {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:15px;padding-top:16px;margin-top:15px;border-top:1px solid #243955}
+.car-skill h4 {font-size:16px;margin-top:6px}
+.car-skill small {display:flex;align-items:center;gap:6px;font-size:13px}
+.car-skill small.car-done {color:var(--car-mint)}
+.car-actions {justify-content:flex-start;gap:9px}
+.car-actions :is(.button,.primary) {flex-direction:row-reverse}
+.car-foot {margin-top:13px;gap:5px}
+.car-foot small {flex:1 1 335px;line-height:1.45;color:#a9bedb}
+.car-foot .plain {min-height:36px;font-size:13px}
+.car-note {display:block;margin-top:7px;color:#ffda9d}
+.car-preview {background:#0b172a;border-radius:12px;padding:12px 14px}
+.car-preview small {color:#9fc4ff}
+.car-preview p {margin-top:6px}
+#car-goal :is(label,select),.car-answer label {min-width:0}
+#car-goal label,.car-answer label {display:grid;gap:7px}
+.car-answer {display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.car-answer label {flex:1 1 190px}
+.car-answer .primary {min-height:44px}
+.car-help {gap:6px}
+.car-study h3 {margin-top:8px}
+.car :is(.plain,.button,.primary),.car-quick button {min-height:40px}
+@container career (max-width:765px) {
+  .car-path {grid-auto-flow:row;gap:2px}
+  .car-node {display:grid;grid-template-columns:34px 1fr;grid-template-rows:auto auto;text-align:left;padding:7px 9px;gap:2px 12px;justify-items:start}
+  .car-node b {text-wrap:initial}
+  .car-dot {grid-row:1/3}
+  .car-caption {margin:0}
+  .car-path li:not(:last-child)::after {left:26px;top:calc(50% + 17px);height:calc(100% - 32px);width:2px}
+  .car-skill {grid-template-columns:minmax(0,1fr);gap:10px}
+  .car-actions {justify-content:flex-start}
+}
+@container career (max-width:520px) {
+  .car h2 {font-size:19px}
+  .car-heading {align-items:flex-start;gap:10px}
+  .car-icon {width:37px;height:37px;border-radius:12px}
+  .car-quick {display:grid;grid-template-columns:minmax(0,1fr)}
+  .car-choice {justify-content:space-between;border-radius:11px}
+  .car-head .button,.car-quick .car-choice,.car-actions :is(.button,.plain,.primary) {width:100%;min-height:44px}
+  .car-actions {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr))}
+  #car-stage {padding:13px}
+  .car-progress {gap:5px 12px;justify-content:space-between}
+  .car-progress progress {flex:1 0 100%;order:1}
+  .car-foot .plain {padding-left:0}
+}

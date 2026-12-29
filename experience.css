@@ -1,0 +1,44 @@
+.ex-start,.ex-note,.ex-task,.ex-gap {
+  border:1px solid #2e4767;border-radius:16px;padding:clamp(15px,2.2vw,22px);
+  overflow-wrap:anywhere;line-height:1.55;min-width:0
+}
+.ex-start{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;
+  margin:16px 0 22px;background:linear-gradient(112deg,#142c40,#101d35)}
+.memo-page .ex-start h2{margin:0 0 7px;font-size:19px;line-height:1.32}
+.ex-start p,.ex-form p,.ex-detail p,.ex-note{font-size:14px;color:#bfcee5}
+.ex-start>.button{flex-shrink:0}
+.ex-task,.ex-note{background:#0d192c;margin:12px 0}
+.ex-note summary,.ex-task summary,.ex-form summary{cursor:pointer;color:#a8cdff;font-size:15px}
+.ex-detail summary:focus-visible,.ex-form summary:focus-visible,.ex-note summary:focus-visible{
+  outline:2px solid var(--light);outline-offset:3px}
+.ex-note label,.ex-task details,.ex-task ol,.memo-content .ex-task ol{margin:12px 0}
+.ex-task h4,dialog .ex-form h3{margin:0 0 5px}
+.ex-task small,.ex-note small{display:block;margin-top:8px;line-height:1.5}
+.ex-detail .xp-fields dt{color:#a7cdff}
+.ex-progress{display:flex;align-items:center;gap:15px;font-size:14px;color:#a7cdff}
+.ex-progress progress{flex:1;min-width:0;accent-color:#74b8ff;height:9px}
+.ex-form :is(label,textarea,select),.ex-note :is(label,select){min-width:0;max-width:100%}
+.ex-form input[type=radio]{flex:0 0 18px;min-height:18px;height:18px;accent-color:var(--accent)}
+.ex-gaps{background:var(--panel)}
+.ex-gap{background:#0c192c;margin:16px 0}
+.ex-gap .between{margin-bottom:6px}
+.ex-gap b{font-size:17px}
+.ex-gap p b{font-size:14px;color:#c5d6f1}
+.ex-gap a{color:var(--light);text-decoration:underline;text-underline-offset:3px}
+.ex-task>summary{font-weight:600}
+.ex-task>p,.ex-note>p{margin:10px 0}
+.ex-form fieldset.ex-task{margin:0;padding:12px}
+.ex-form fieldset.ex-task legend{color:#aacfff;padding:0 6px}
+.ex-form fieldset.ex-task .inline+.inline{margin-top:7px}
+.ex-gap .row:not(:empty){margin-top:13px}
+.ex-status{font-size:13px;color:#9be2d6}
+.ex-gaps>.row{margin-bottom:6px}
+.ex-gaps .row button,.ex-start button,.ex-form .row button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+@container (max-width:630px){
+  .ex-start{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:540px){
+  .ex-gaps .row button,.ex-start .button,.ex-form .row button{min-height:44px;flex:auto;width:100%}
+  .ex-gap .between{align-items:flex-start;flex-direction:column}
+  .ex-gap{padding:14px}
+}

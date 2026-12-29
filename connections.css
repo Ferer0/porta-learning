@@ -1,0 +1,98 @@
+/* Интеграции */
+.conn-page{width:min(90%,990px);container-type:inline-size}
+.conn-page .intro{max-width:680px;margin:12px 0 26px;color:var(--muted)}
+.conn-heading,.conn-topline,.conn-group h3,.conn-code,.conn-server,.conn-saved{display:flex;align-items:center;gap:12px}
+.conn-heading,.conn-code{justify-content:space-between}
+.conn-heading{flex-wrap:wrap}
+.conn-heading:not(:first-child){margin:28px 0 14px;gap:6px 12px}
+.conn-heading .row{gap:8px}
+.conn-heading h2{margin:0;font-size:19px;letter-spacing:-.4px}
+.conn-heading .plain{font-size:13px;font-weight:500;gap:7px}
+.conn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.conn-topic,.conn-group,.conn-list{border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+.conn-topic,.conn-group{display:flex;flex-direction:column;align-items:flex-start;padding:21px 22px;gap:12px;min-width:0}
+.conn-topic h3,.conn-group h3,.conn-saved h3{font-size:17px}
+.conn-topic p,.conn-group p{flex:1;font-size:14px;color:var(--muted);max-width:45ch}
+.conn-group{background:linear-gradient(125deg,#528bff1d,transparent 90%),var(--panel);border-color:#528bff4a}
+.conn-group h3 svg{color:#92baff}
+.conn-group .row{gap:6px}
+.conn-chip,.conn-file,.conn-choices span{display:inline-flex;align-items:center;border:1px solid #729eed3d;border-radius:10px;background:#528bff0b;padding:7px 11px;color:#bfdaff;font-size:13px;font-weight:500;min-height:35px}
+.conn-chip:hover,.conn-file:hover,.conn-choices span:hover{color:white;background:#528bff26;border-color:#528bff70}
+.conn-icon{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;color:#a6c8ff;background:#528bff23;box-shadow:inset 0 0 0 1px #fff1;flex-shrink:0}
+.conn-1c{color:#ffdc95;background:#ffb4431c}
+.conn-excel{color:#7bdfb8;background:#3dca8b1c}
+.conn-ai{color:#c4aaff;background:#ad89ff21}
+.conn-topic .row,.conn-group .row{margin-top:4px}
+.conn-topic .row .button,.conn-topic .row .plain,.conn-saved .button,.conn-saved .plain{font-size:13px}
+.conn-topic .row .button,.conn-saved .button{min-height:36px;padding:8px 11px}
+.conn-topline{align-self:stretch}
+.conn-topline small{color:var(--blue);margin-left:auto}
+.conn-caption{font-size:13px;color:var(--muted);margin:16px 0}
+.conn-saved{padding:16px 18px}
+#conn-query{margin-bottom:12px}
+.conn-no-results{padding:18px;color:var(--muted)}
+.conn-saved+.conn-saved{border-top:1px solid var(--line)}
+.conn-name{flex:1;min-width:0;overflow-wrap:anywhere}
+.conn-name small{display:block;margin-top:3px}
+.conn-saved .conn-tools{gap:4px}
+.conn-warning{background:#ffbf5410;border:1px solid #ffbf542b;color:#ffdc95;margin:14px 0;padding:12px 15px;border-radius:12px;font-size:14px}
+.conn-tools [data-act="conn-delete"]:hover{color:#ffb4b4;background:#e951511f}
+#conn-config fieldset,.conn-questions{margin:0;border:0;padding:0;min-width:0}
+#conn-config legend,.conn-questions legend{font-size:14px;margin-bottom:8px;padding:0}
+.conn-choices{display:flex;flex-wrap:wrap;gap:7px}
+.conn-choices label,.conn-file{position:relative;cursor:pointer}
+.conn-choices span{color:var(--text);border-color:var(--line)}
+.conn-choices input,.conn-file input{position:absolute;width:1px;height:1px;min-height:0;margin:0;padding:0;border:0;opacity:0}
+.conn-choices input:checked+span{color:#daeaff;border-color:var(--accent);background:#528bff33}
+.conn-choices input:focus-visible+span,.conn-file:focus-within{outline:2px solid var(--blue);outline-offset:3px}
+#conn-config #conn-hint{margin:9px 0 0}
+#conn-field[hidden]{display:none}
+.conn-guide h3{color:var(--muted);font-size:13px;font-weight:500;margin:18px 0 6px}
+.conn-guide h3:first-child{margin-top:0}
+.conn-guide .option{padding:10px;gap:12px}
+.conn-guide .option span:nth-child(2){flex:1}
+.conn-guide .option svg{color:inherit}
+.conn-guide .option>svg{color:var(--muted)}
+.conn-guide .option small{line-height:1.4;margin-top:3px}
+.conn-path{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;border:1px solid #528bff47;background:#528bff10;padding:14px 12px;border-radius:13px;color:#c3ddff;font-size:14px;text-align:center;overflow-wrap:anywhere}
+.conn-path svg{color:var(--blue)}
+.conn-code{font-size:14px;margin-top:8px}
+.conn-detail pre{margin:2px 0 12px;overflow-wrap:anywhere}
+.conn-server{flex-wrap:wrap;gap:6px 12px;margin:12px 0}
+.conn-server small{flex:1 1 155px;line-height:1.45}
+.conn-server button{font-size:13px;padding:0;gap:6px}
+#conn-sample .conn-server{margin:0}
+.conn-file{flex-direction:row;gap:7px;line-height:1.4}
+.conn-questions{overflow-y:auto;max-height:43dvh;overscroll-behavior:contain}
+.conn-questions label{flex-direction:row;align-items:flex-start;padding:12px;gap:10px;border:1px solid var(--line);border-radius:12px;margin-bottom:6px;cursor:pointer;overflow-wrap:anywhere}
+.conn-questions label:has(input:checked){background:#528bff14;border-color:#528bff80}
+.conn-questions input{flex-shrink:0;width:17px;height:17px;min-height:0;accent-color:var(--accent);margin:2px 0 0}
+@container(max-width:690px){
+  .conn-grid{grid-template-columns:1fr}
+  .conn-topic,.conn-group{padding:16px 17px}
+  .conn-page .conn-heading:not(:first-child){margin-top:23px}
+  .conn-heading:first-child .row{flex-wrap:wrap}
+  .conn-saved{flex-wrap:wrap;padding:14px}
+  .conn-saved .conn-tools{width:100%}
+  .conn-tools .plain{margin-right:auto}
+}
+@media(max-width:700px){
+  .sub.conn-page{width:calc(100% - 32px)}
+  .conn-heading:first-child .row button{min-height:40px;font-size:13px;gap:6px;padding:9px 11px}
+  .conn-chip,.conn-choices span,.conn-file{min-height:38px}
+  .conn-guide .option{padding:10px 0;gap:10px}
+  .conn-detail pre{font-size:12px}
+}
+@media(max-width:470px){
+  .conn-heading:first-child .row{width:100%}
+  .conn-heading:first-child .row button{flex:1 1 135px}
+  .conn-saved .button{padding:8px;gap:6px}
+  .conn-tools .button svg{display:none}
+  .conn-tools .tool{width:32px}
+  .conn-path{font-size:13px;padding:12px 6px;gap:3px}
+}
+@media(max-width:350px){
+  .conn-heading:first-child .row button{flex-basis:100%}
+  .conn-saved .conn-tools{gap:2px}
+  .conn-saved .button{font-size:12px}
+}
